@@ -7,8 +7,9 @@
 
 **Development**
 
-- [Setup](Setup)
-- [Deploying Sledge](Deployment)
+- [First Time Setup](Setup)
+- [Development](Development)
+- [Deployment](Deployment)
 
 **Archive**
 

@@ -1,6 +1,8 @@
 # Deployment
 
-Sledge is currently in the process of being deployed on AWS EC2. As of now, the dev server is hosted on a t2.micro instance with 8GB of storage space.
+Sledge is deployed on AWS EC2. As of now, the dev server is hosted on a t2.micro instance with 8GB of storage space.
+
+NOTE: The amount of resources Sledge uses has not been properly measured yet. It may be advisable to open an instance with higher specs if needed.
 
 1. Create EC2 instance and connect to it. Keep the .pem key somewhere safe!
    1. Create instance:
