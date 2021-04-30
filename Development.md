@@ -28,7 +28,7 @@ Notes:
 
 ## Linting and Formatting
 
-We use ESLint and Prettier to automatically format and lint our code. At the moment, we follow (Airbnb's JavaScript Style Guide)[https://github.com/airbnb/javascript#airbnb-javascript-style-guide-].
+We use ESLint and Prettier to automatically format and lint our code. At the moment, we follow [Airbnb's JavaScript Style Guide](https://github.com/airbnb/javascript#airbnb-javascript-style-guide-).
 
 ### Linting Commands
 
@@ -38,7 +38,7 @@ We use ESLint and Prettier to automatically format and lint our code. At the mom
 
 ### Other
 
-- If you run into any linting errors that you need clarification on or don't know how to fix, reading (Airbnb's Style Guide)[https://github.com/airbnb/javascript#airbnb-javascript-style-guide-] will likely help point you in the right direction.
+- If you run into any linting errors that you need clarification on or don't know how to fix, reading [Airbnb's Style Guide](https://github.com/airbnb/javascript#airbnb-javascript-style-guide-) will likely help point you in the right direction.
 - Ask any questions you might have to your Project Lead!
 
 ## Testing
