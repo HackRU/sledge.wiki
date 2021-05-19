@@ -7,13 +7,16 @@ The general process for contributing to Sledge is as follows:
 1. You have been assigned to work on a feature.
 2. Create and checkout a new branch for your feature.
 3. Make your changes to the code.
-4. Run `npm run lint` to run ESLint and see what changes you need to make.
+4. Write a test for your changes, if applicable.
+5. Run `npm run lint` to run ESLint and see what changes you need to make.
    - Note: To test a specific file, you can run `npx eslint <your file>`.
-5. Push your changes to a branch.
-6. When you're done making changes, make a pull request in GitHub.
-7. Wait for someone to review your code (usually project lead).
-8. If they request changes, repeat steps 3-5.
-9. If not, they'll merge your changes.
+6. Run `npm test` to test your code.
+7. If everything looks good, push your changes to your branch.
+8. When you're done making changes, in GitHub, make a pull request to merge your branch into `env/dev`.
+9. Notify and wait for someone to review your code (usually project lead).
+10. If they request changes, repeat steps 3-7.
+   - Note: Your pull request will automatically be updated with your new changes on your branch.
+11. If not, they'll approve merge your changes!
 
 Notes:
 
