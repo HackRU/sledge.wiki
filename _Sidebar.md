@@ -1,7 +1,10 @@
+**Welcome**
+
 - [Home](Home)
 
 **Using Sledge**
 
+- [Application Flow](Flow)
 - Day-Of (to be implemented)
 - [API](Endpoints)
 
