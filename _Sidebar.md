@@ -5,7 +5,7 @@
 **Using Sledge**
 
 - [Application Flow](Flow)
-- Day-Of (to be implemented)
+- [Day-Of](Dayof)
 - [API](Endpoints)
 
 **Development**
