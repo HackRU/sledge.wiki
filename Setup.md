@@ -30,10 +30,11 @@ Then you can enter the repository (that is now on your computer) with:
 
 ## Frontend
 
-The frontend has not been worked on yet, but here's how to set it up:
+Here's how to set up the frontend:
 
-1. Go into the frontend directory: `cd frontend`
+1. Go into the frontend directory: `cd client`
 2. Install the node dependencies: `npm i`
+3. Copy the .env example file: `cp .env.example .env`
 3. Start the web app: `npm start`
 
 And in your web browser, if you open `localhost:3000` (if it didn't already automatically open), you'll see the spinning React.js logo.
