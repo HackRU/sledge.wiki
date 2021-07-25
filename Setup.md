@@ -34,7 +34,8 @@ The frontend has not been worked on yet, but here's how to set it up:
 
 1. Go into the frontend directory: `cd frontend`
 2. Install the node dependencies: `npm i`
-3. Start the web app: `npm start`
+3. Create a copy of the `.env.example` file, and name the copy `.env`: `cp .env.example .env`
+4. Start the web app: `npm start`
 
 And in your web browser, if you open `localhost:3000` (if it didn't already automatically open), you'll see the spinning React.js logo.
 
